@@ -1,0 +1,16 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "入门",
+      "description": "零基础快速上手米家极客版自动化。",
+      "skills": ["mijia-geek-beginner"]
+    },
+    {
+      "title": "核心技能",
+      "description": "规则编写、备份解析、控制台操作的专业技能。",
+      "skills": ["mijia-geek-rule", "mijia-geek-backup", "mijia-geek-console"]
+    }
+  ]
+}
