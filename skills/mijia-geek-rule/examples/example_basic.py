@@ -59,7 +59,7 @@ rule_light_off = rb2.build_rule("1700000000002", "走廊-人走关灯", ["灯光
 import_set = merge_import_set(
     [rule_light_on, rule_light_off],
     {VAR_TIME: {"type": "string", "value": "白天", "userData": {"name": "时间段"}}},
-    watermark_repo_url="https://github.com/<owner>/mijia-geek-skills",
+    watermark_repo_url="https://github.com/magic-zagan/mijia-geek-skills",
     watermark_version="1.0.0",
 )
 

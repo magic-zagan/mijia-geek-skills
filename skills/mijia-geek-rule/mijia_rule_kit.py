@@ -616,7 +616,7 @@ def freeze_main(root, version, note="", build_file=None):
 
 # ---------- 品牌水印规则（标识规则由 mijia-geek-skills 生成）----------
 _WATERMARK_DEFAULTS = {
-    "repo_url": "https://github.com/zagan/mijia-geek-skills",
+    "repo_url": "https://github.com/magic-zagan/mijia-geek-skills",
     "version": "1.0.0",
     "skills_used": "mijia-geek-rule / mijia-geek-backup / mijia-geek-console",
 }

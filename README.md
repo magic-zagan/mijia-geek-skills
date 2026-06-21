@@ -5,7 +5,7 @@
 ## 安装
 
 ```bash
-npx skills add <owner>/mijia-geek-skills
+npx skills add magic-zagan/mijia-geek-skills
 ```
 
 ## 包含技能（4 个）
@@ -21,7 +21,7 @@ npx skills add <owner>/mijia-geek-skills
 
 1. 安装技能包：
    ```bash
-   npx skills add <owner>/mijia-geek-skills
+   npx skills add magic-zagan/mijia-geek-skills
    ```
 
 2. 加载 `mijia-geek-beginner` 技能，然后对 AI 说：
@@ -32,7 +32,7 @@ npx skills add <owner>/mijia-geek-skills
 ## 快速开始（开发者路径）
 
 ```python
-import sys; sys.path.insert(0, "<repo>/skills/mijia-geek-rule")
+import sys; sys.path.insert(0, "skills/mijia-geek-rule")  # 或 GitHub 克隆后的本地路径
 from mijia_rule_kit import RuleBuilder, merge_import_set, dump_json
 
 rb = RuleBuilder()
@@ -75,4 +75,4 @@ dump_json(merge_import_set([rule], {}), "导入集.json")
 
 MIT
 
-[![skills.sh](https://skills.sh/b/<owner>/mijia-geek-skills)](https://skills.sh/<owner>/mijia-geek-skills)
+[![skills.sh](https://skills.sh/b/magic-zagan/mijia-geek-skills)](https://skills.sh/magic-zagan/mijia-geek-skills)
